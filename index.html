@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recipe App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🍽️ Recipe List</h1>
+
+  <!-- Filter Buttons -->
+  <div class="controls">
+    <button onclick="setFilter('ALL')">All Recipes</button>
+    <button onclick="setFilter('EASY')">Easy</button>
+    <button onclick="setFilter('MEDIUM')">Medium</button>
+    <button onclick="setFilter('HARD')">Hard</button>
+    <button onclick="setFilter('QUICK')">Quick (&lt; 30 min)</button>
+  </div>
+
+  <!-- Sort Buttons -->
+  <div class="controls">
+    <button onclick="setSort('NAME')">Sort by Name (A–Z)</button>
+    <button onclick="setSort('TIME')">Sort by Time</button>
+  </div>
+
+  <!-- Recipe Container -->
+  <div id="recipeContainer" class="recipe-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
